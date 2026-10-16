@@ -33,8 +33,8 @@ sudo apt install -y vlc
 # sshpass
 sudo apt install -y sshpass
 
-# flameshot
-sudo apt install -y flameshot
+# screenshot tool (ksnip)
+sudo apt install -y ksnip
 
 # htop
 sudo apt-get install -y htop
