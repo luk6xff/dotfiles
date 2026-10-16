@@ -28,13 +28,13 @@ sudo usermod -a -G dialout $USER
 sudo apt install -y mc
 
 # vlc
-#sudo apt install -y vlc
+sudo apt install -y vlc
 
 # sshpass
 sudo apt install -y sshpass
 
 # flameshot
-sudo snap install -y flameshot
+sudo apt install -y flameshot
 
 # htop
 sudo apt-get install -y htop
